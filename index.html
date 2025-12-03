@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>S.I.M.P. Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1 class="tooltip">
+            S.I.M.P. Generator 😳❤️
+            <span class="tooltip-text">Simp Intensity Message Producer</span>
+        </h1>
+        <p>Declare your devotion to your waifu/husbando!</p>
+        <p>Let the world know you're a fucking simp!</p>
+
+        <div class="input-group">
+            <label for="nameInput">Your name:</label>
+            <input type="text" id="nameInput" placeholder="eg. Scratch" required>
+        </div>
+
+        <div class="input-group">
+            <label for="waifuInput">Your waifu/husbando:</label>
+            <input type="text" id="waifuInput" placeholder="eg. Dialyn" required>
+        </div>
+
+        <div class="input-group">
+            <label for="ageInput">Your Age:</label>
+            <input type="number" id="ageInput" placeholder="eg. 21" min="18" required>
+        </div>
+
+        <div class="input-group">
+            <label for="locationInput">Your Location:</label>
+            <input type="text" id="locationInput" placeholder="eg. Pampanga" required>  
+        </div>
+
+        <div class="input-group">
+            <label for="simpLevel">Simp Intensity (0–100)</label>
+            <input type="range" id="simpLevel" min="0" max="100" value="50" required>
+        </div>
+
+        <button onclick="generateMessage()">Generate My Simp Declaration</button>
+
+        <div id="result" class="result-box"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
